@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Shop</string>
+    <string name="enter_thing">Enter name thing</string>
+    <string name="enter_madein">Made in</string>
+    <string name="enter_price">Enter price</string>
+    <string name="enter_quantity">Enter quantity</string>
+    <string name="send">Send</string>
+</resources>
